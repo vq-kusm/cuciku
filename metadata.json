@@ -1,0 +1,6 @@
+{
+  "name": "BersihKilat POS - Kasir & Manajemen Laundry",
+  "description": "Aplikasi kasir POS dan manajemen operasional laundry UMKM multi-outlet dengan nota WhatsApp 1-klik dan kontrol anti-fraud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
